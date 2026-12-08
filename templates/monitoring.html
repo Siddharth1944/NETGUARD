@@ -1,0 +1,176 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NETGUARD | Network Monitoring</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            <h2>🛡 NETGUARD</h2>
+            <p>Network Security Platform</p>
+        </div>
+
+        <nav class="sidebar-nav">
+
+            <a href="/" class="nav-link">
+                <span>▦</span> Dashboard
+            </a>
+
+            <a href="/monitoring" class="nav-link active">
+                <span>◈</span> Network Monitoring
+            </a>
+
+            <a href="/threat-detection" class="nav-link">
+               <span>⚠</span> Threat Detection
+            </a>
+
+            <a href="/alerts" class="nav-link">
+                <span>☷</span> Security Alerts
+            </a>
+
+            <a href="/reports" class="nav-link">
+                <span>▤</span> Reports
+            </a>
+
+            <a href="/settings" class="nav-link">
+            <span>⚙</span> Settings
+            </a>
+
+        </nav>
+
+        <div class="sidebar-footer">
+            <p>NETGUARD v1.0</p>
+            <p>Security Monitoring System</p>
+        </div>
+
+    </aside>
+
+
+    <main class="main-content">
+
+        <header class="topbar">
+
+            <div>
+                <h2>Network Monitoring</h2>
+                <p>Network traffic analysis and packet monitoring</p>
+            </div>
+
+            <div class="system-status">
+                <span class="status-dot"></span>
+                System Online
+            </div>
+
+        </header>
+
+
+        <section class="dashboard-overview">
+
+            <div class="section-heading">
+                <h2>Network Traffic Overview</h2>
+                <p>Analysis based on the selected PCAP capture</p>
+            </div>
+
+            <div class="stats-grid">
+
+                <div class="stat-card">
+                    <div class="stat-info">
+                        <p>Total Packets</p>
+                        <h2 id="monitorPackets">0</h2>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-info">
+                        <p>TCP SYN Packets</p>
+                        <h2 id="monitorSyn">0</h2>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-info">
+                        <p>Unique Destination Ports</p>
+                        <h2 id="monitorPorts">0</h2>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section class="analytics-section">
+
+            <div class="section-heading">
+                <h2>TCP SYN Traffic Analysis</h2>
+                <p>Distribution of initial TCP SYN packets over time</p>
+            </div>
+
+            <div class="chart-panel">
+
+                <div class="chart-container">
+                    <canvas id="monitorTrafficChart"></canvas>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section class="system-panel">
+
+            <div class="section-header">
+                <div>
+                    <h2>Capture Information</h2>
+                    <p>Details of the analyzed network capture</p>
+                </div>
+            </div>
+
+            <div class="system-info-grid">
+
+                <div class="info-item">
+                    <p>Capture File</p>
+                    <h3>port_scan_investigation.pcapng</h3>
+                </div>
+
+                <div class="info-item">
+                    <p>Source IP</p>
+                    <h3>127.0.0.1</h3>
+                </div>
+
+                <div class="info-item">
+                    <p>Destination IP</p>
+                    <h3>127.0.0.1</h3>
+                </div>
+
+                <div class="info-item">
+                    <p>Analysis Tool</p>
+                    <h3>Python + Scapy</h3>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script src="{{ url_for('static', filename='js/monitoring.js') }}"></script>
+
+</body>
+</html>

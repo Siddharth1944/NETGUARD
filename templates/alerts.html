@@ -1,0 +1,212 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NETGUARD | Security Alerts</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <h2>🛡 NETGUARD</h2>
+            <p>Network Security Platform</p>
+        </div>
+
+        <nav class="sidebar-nav">
+
+            <a href="/" class="nav-link">
+                <span>▦</span> Dashboard
+            </a>
+            
+             <a href="/monitoring" class="nav-link">
+               <span>◈</span> Network Monitoring
+            </a>
+
+
+            <a href="/threat-detection" class="nav-link">
+               <span>⚠</span> Threat Detection
+            </a>
+
+            <a href="/alerts" class="nav-link active">
+                <span>☷</span> Security Alerts
+            </a>
+            <a href="/reports" class="nav-link">
+                <span>▤</span> Reports
+            </a>
+
+            <a href="/settings" class="nav-link">
+                <span>⚙</span> Settings
+            </a>
+
+        </nav>
+
+        <div class="sidebar-footer">
+            <p>NETGUARD v1.0</p>
+            <p>Security Monitoring System</p>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h2>Security Alerts</h2>
+                <p>Investigate detected network security threats</p>
+            </div>
+
+            <div class="system-status">
+                <span class="status-dot"></span>
+                System Online
+            </div>
+        </header>
+
+
+        <!-- ALERT SUMMARY -->
+        <section class="dashboard-overview">
+
+            <div class="section-heading">
+                <h2>Alert Management</h2>
+                <p>Search and filter security alerts</p>
+            </div>
+
+            <div class="stats-grid">
+
+                <div class="stat-card">
+                    <div class="stat-info">
+                        <p>Total Alerts</p>
+                        <h2 id="alertTotal">0</h2>
+                    </div>
+                </div>
+
+                <div class="stat-card high-card">
+                    <div class="stat-info">
+                        <p>High Severity</p>
+                        <h2 id="alertHigh">0</h2>
+                    </div>
+                </div>
+
+                <div class="stat-card medium-card">
+                    <div class="stat-info">
+                        <p>Medium Severity</p>
+                        <h2 id="alertMedium">0</h2>
+                    </div>
+                </div>
+
+                <div class="stat-card low-card">
+                    <div class="stat-info">
+                        <p>Low Severity</p>
+                        <h2 id="alertLow">0</h2>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SEARCH AND FILTER -->
+        <section class="alerts-section">
+
+            <div class="section-header">
+                <div>
+                    <h2>All Security Alerts</h2>
+                    <p>Filter alerts by IP address and severity</p>
+                </div>
+            </div>
+
+            <div class="alert-filters">
+
+                <input
+                    type="text"
+                    id="alertSearch"
+                    placeholder="Search source or destination IP..."
+                >
+
+                <select id="severityFilter">
+                    <option value="ALL">All Severities</option>
+                    <option value="HIGH">High</option>
+                    <option value="MEDIUM">Medium</option>
+                    <option value="LOW">Low</option>
+                </select>
+
+            </div>
+
+
+            <!-- ALERT TABLE -->
+            <div class="table-container">
+
+                <table class="alerts-table">
+
+                    <thead>
+                        <tr>
+                            <th>Source IP</th>
+                            <th>Destination IP</th>
+                            <th>Unique Ports</th>
+                            <th>Duration</th>
+                            <th>Severity</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="allAlertsTable">
+                        <tr>
+                            <td colspan="6">Loading alerts...</td>
+                        </tr>
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <p id="alertPageStatus" class="detection-status"
+               role="status" aria-live="polite"></p>
+
+        </section>
+
+<!-- ALERT DETAILS MODAL -->
+<div id="alertDetailsModal" class="alert-modal" hidden>
+
+    <div class="alert-modal-content">
+
+        <div class="alert-modal-header">
+            <h2>Security Alert Investigation</h2>
+
+            <button id="closeAlertModal"
+                    class="close-modal-btn"
+                    type="button">
+                ×
+            </button>
+        </div>
+
+        <div id="alertDetailsContent">
+            <!-- Alert details will load here -->
+        </div>
+
+    </div>
+
+</div>
+
+
+    </main>
+
+</div>
+
+<script src="{{ url_for('static', filename='js/alerts.js') }}"></script>
+
+</body>
+</html>

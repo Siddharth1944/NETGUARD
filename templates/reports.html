@@ -1,0 +1,179 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NETGUARD | Reports</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <h2>🛡 NETGUARD</h2>
+            <p>Network Security Platform</p>
+        </div>
+
+        <nav class="sidebar-nav">
+
+            <a href="/" class="nav-link">
+                <span>▦</span> Dashboard
+            </a>
+
+             <a href="/monitoring" class="nav-link">
+               <span>◈</span> Network Monitoring
+            </a>
+
+            <a href="/threat-detection" class="nav-link">
+               <span>⚠</span> Threat Detection
+            </a>
+
+            <a href="/alerts" class="nav-link">
+                <span>☷</span> Security Alerts
+            </a>
+
+            <a href="/reports" class="nav-link active">
+                <span>▤</span> Reports
+            </a>
+            <a href="/settings" class="nav-link">
+                <span>⚙</span> Settings
+            </a>
+        </nav>
+
+        <div class="sidebar-footer">
+            <p>NETGUARD v1.0</p>
+            <p>Security Monitoring System</p>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <header class="topbar">
+
+            <div>
+                <h2>Security Reports</h2>
+                <p>Download and review network security reports</p>
+            </div>
+
+            <div class="system-status">
+                <span class="status-dot"></span>
+                System Online
+            </div>
+
+        </header>
+
+
+        <!-- REPORT OVERVIEW -->
+        <section class="dashboard-overview">
+
+            <div class="section-heading">
+                <h2>Report Management</h2>
+                <p>Access generated security analysis reports</p>
+            </div>
+
+            <div class="report-grid">
+
+                <!-- JSON REPORT -->
+                <div class="report-card">
+
+                    <div class="report-icon">📄</div>
+
+                    <h3>JSON Security Report</h3>
+
+                    <p>
+                        Download structured security alert data
+                        in JSON format.
+                    </p>
+
+                    <a href="/api/reports/download/json"
+                       class="report-download-btn">
+                        Download JSON
+                    </a>
+
+                </div>
+
+
+                <!-- CSV REPORT -->
+                <div class="report-card">
+
+                    <div class="report-icon">📊</div>
+
+                    <h3>CSV Security Report</h3>
+
+                    <p>
+                        Download security alert records
+                        in spreadsheet-compatible CSV format.
+                    </p>
+
+                    <a href="/api/reports/download/csv"
+                       class="report-download-btn">
+                        Download CSV
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- REPORT INFORMATION -->
+        <section class="system-panel">
+
+            <div class="section-header">
+                <div>
+                    <h2>Report Information</h2>
+                    <p>Details about the generated reports</p>
+                </div>
+            </div>
+
+            <div class="system-info-grid">
+
+                <div class="info-item">
+                    <p>JSON Report</p>
+                    <h3>security_alerts.json</h3>
+                </div>
+
+                <div class="info-item">
+                    <p>CSV Report</p>
+                    <h3>security_alerts.csv</h3>
+                </div>
+
+                <div class="info-item">
+                    <p>Report Location</p>
+                    <h3>reports/</h3>
+                </div>
+
+                <div class="info-item">
+                    <p>Detection Engine</p>
+                    <h3>Python + Scapy</h3>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <footer class="dashboard-footer">
+            <p>NETGUARD Network Threat Detection Platform &copy; 2026</p>
+        </footer>
+
+    </main>
+
+</div>
+
+</body>
+</html>

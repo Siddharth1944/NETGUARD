@@ -1,0 +1,307 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NETGUARD | Network Threat Detection</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <h2>🛡 NETGUARD</h2>
+            <p>Network Security Platform</p>
+        </div>
+
+        <nav class="sidebar-nav">
+
+            <a href="/" class="nav-link active">
+                <span>▦</span> Dashboard
+            </a>
+
+             <a href="/monitoring" class="nav-link">
+               <span>◈</span> Network Monitoring
+            </a>
+
+            <a href="/threat-detection" class="nav-link">
+               <span>⚠</span> Threat Detection
+            </a>
+
+            <a href="/alerts" class="nav-link">
+             <span>☷</span> Security Alerts
+            </a>
+
+           <a href="/reports" class="nav-link">
+             <span>▤</span> Reports
+           </a>
+
+            <a href="/settings" class="nav-link">
+            <span>⚙</span> Settings
+            </a>
+            
+        
+    </nav>
+
+        <div class="sidebar-footer">
+            <p>NETGUARD v1.0</p>
+            <p>Security Monitoring System</p>
+        </div>
+
+       
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- TOPBAR -->
+        <header class="topbar">
+
+            <div>
+                <h2>Security Dashboard</h2>
+                <p>Network Traffic Analysis & Threat Detection</p>
+            </div>
+
+            <div class="system-status">
+                <span class="status-dot"></span>
+                System Online
+            </div>
+
+        </header>
+
+
+        <!-- DASHBOARD OVERVIEW -->
+        <section class="dashboard-overview" id="threatDetection">
+
+            <div class="overview-header">
+
+                <div>
+                    <h2>Dashboard Overview</h2>
+                    <p>Monitor network activity and security threats.</p>
+                </div>
+
+                <button id="runDetectionBtn"
+                        class="run-detection-btn"
+                        type="button">
+
+                    ▶ Run Detection
+
+                </button>
+
+            </div>
+
+            <p id="detectionStatus" class="detection-status"
+               role="status" aria-live="polite"></p>
+
+
+            <!-- STATISTICS CARDS -->
+            <div class="stats-grid">
+
+                <div class="stat-card">
+                    <div class="stat-info">
+                        <p>Total Packets</p>
+                        <h2 id="totalPackets">0</h2>
+                    </div>
+                    <div class="stat-icon">📡</div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-info">
+                        <p>Total Alerts</p>
+                        <h2 id="totalAlerts">0</h2>
+                    </div>
+                    <div class="stat-icon">🔔</div>
+                </div>
+
+                <div class="stat-card high-card">
+                    <div class="stat-info">
+                        <p>High Severity</p>
+                        <h2 id="highAlerts">0</h2>
+                    </div>
+                    <div class="stat-icon">🔴</div>
+                </div>
+
+                <div class="stat-card medium-card">
+                    <div class="stat-info">
+                        <p>Medium Severity</p>
+                        <h2 id="mediumAlerts">0</h2>
+                    </div>
+                    <div class="stat-icon">🟠</div>
+                </div>
+
+                <div class="stat-card low-card">
+                    <div class="stat-info">
+                        <p>Low Severity</p>
+                        <h2 id="lowAlerts">0</h2>
+                    </div>
+                    <div class="stat-icon">🟢</div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SECURITY ANALYTICS -->
+        <section class="analytics-section" id="trafficAnalytics">
+
+            <div class="section-heading">
+                <h2>Security Analytics</h2>
+                <p>Visual analysis of detected network activity</p>
+            </div>
+
+            <div class="charts-grid">
+
+                <!-- SEVERITY DOUGHNUT CHART -->
+                <div class="chart-panel">
+
+                    <div class="section-header">
+                        <div>
+                            <h2>Alert Severity Distribution</h2>
+                            <p>Breakdown of detected security alerts</p>
+                        </div>
+                    </div>
+
+                    <div class="chart-container">
+                        <canvas id="severityChart"></canvas>
+                    </div>
+
+                </div>
+
+
+                <!-- TCP SYN LINE CHART -->
+                <div class="chart-panel">
+
+                    <div class="section-header">
+                        <div>
+                            <h2>TCP SYN Traffic Over Time</h2>
+                            <p>Initial TCP SYN packets captured per second</p>
+                        </div>
+                    </div>
+
+                    <div class="chart-container">
+                        <canvas id="trafficChart"></canvas>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SYSTEM INFORMATION -->
+        <section class="system-panel" id="systemInformation">
+
+            <div class="section-header">
+                <div>
+                    <h2>System Information</h2>
+                    <p>Detection environment and monitoring details</p>
+                </div>
+            </div>
+
+            <div class="system-info-grid">
+
+                <div class="info-item">
+                    <p>Application</p>
+                    <h3>NETGUARD</h3>
+                </div>
+
+                <div class="info-item">
+                    <p>Backend</p>
+                    <h3>Python + Flask</h3>
+                </div>
+
+                <div class="info-item">
+                    <p>Detection Engine</p>
+                    <h3>Python + Scapy</h3>
+                </div>
+
+                <div class="info-item">
+                    <p>Packet Analyzer</p>
+                    <h3>Wireshark / Scapy</h3>
+                </div>
+
+                <div class="info-item">
+                    <p>Monitoring Status</p>
+                    <h3 class="online-text">Online</h3>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SECURITY ALERTS TABLE -->
+        <section class="alerts-section" id="securityAlerts">
+
+            <div class="section-header">
+
+                <div>
+                    <h2>Recent Security Alerts</h2>
+                    <p>Potential network threats identified by the detection engine</p>
+                </div>
+
+            </div>
+
+            <div class="table-container">
+
+                <table class="alerts-table">
+
+                    <thead>
+                        <tr>
+                            <th>Source IP</th>
+                            <th>Destination IP</th>
+                            <th>Unique Ports</th>
+                            <th>Duration (sec)</th>
+                            <th>Severity</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="alertsTable">
+
+                        <tr>
+                            <td colspan="5">Loading security alerts...</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer class="dashboard-footer">
+            <p>
+                NETGUARD Network Threat Detection Platform
+                &copy; 2026
+            </p>
+        </footer>
+
+    </main>
+
+</div>
+
+
+<!-- CHART.JS -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<!-- DASHBOARD JAVASCRIPT -->
+<script src="{{ url_for('static', filename='js/dashboard.js') }}"></script>
+
+</body>
+</html>

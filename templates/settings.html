@@ -1,0 +1,248 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NETGUARD | Settings</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <h2>🛡 NETGUARD</h2>
+            <p>Network Security Platform</p>
+        </div>
+
+        <nav class="sidebar-nav">
+
+            <a href="/" class="nav-link">
+                <span>▦</span> Dashboard
+            </a>
+
+            <a href="/monitoring" class="nav-link">
+                <span>◈</span> Network Monitoring
+            </a>
+
+            <a href="/threat-detection" class="nav-link">
+                <span>⚠</span> Threat Detection
+            </a>
+
+            <a href="/alerts" class="nav-link">
+                <span>☷</span> Security Alerts
+            </a>
+
+            <a href="/reports" class="nav-link">
+                <span>▤</span> Reports
+            </a>
+
+            <a href="/settings" class="nav-link active">
+                <span>⚙</span> Settings
+            </a>
+
+        </nav>
+
+        <div class="sidebar-footer">
+            <p>NETGUARD v1.0</p>
+            <p>Security Monitoring System</p>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <header class="topbar">
+
+            <div>
+                <h2>System Settings</h2>
+                <p>Application configuration and system information</p>
+            </div>
+
+            <div class="system-status">
+                <span class="status-dot"></span>
+                System Online
+            </div>
+
+        </header>
+
+
+        <!-- APPLICATION INFORMATION -->
+        <section class="system-panel">
+
+            <div class="section-header">
+                <div>
+                    <h2>Application Information</h2>
+                    <p>NETGUARD platform details</p>
+                </div>
+            </div>
+
+            <div class="system-info-grid">
+
+                <div class="info-item">
+                    <p>Application Name</p>
+                    <h3>NETGUARD</h3>
+                </div>
+
+                <div class="info-item">
+                    <p>Version</p>
+                    <h3>1.0</h3>
+                </div>
+
+                <div class="info-item">
+                    <p>Framework</p>
+                    <h3>Flask</h3>
+                </div>
+
+                <div class="info-item">
+                    <p>Programming Language</p>
+                    <h3>Python</h3>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- DETECTION CONFIGURATION -->
+        <section class="system-panel">
+
+            <div class="section-header">
+                <div>
+                    <h2>Detection Configuration</h2>
+                    <p>Current port scan detection parameters</p>
+                </div>
+            </div>
+
+            <div class="system-info-grid">
+
+                <div class="info-item">
+                    <p>Detection Algorithm</p>
+                    <h3>TCP SYN Analysis</h3>
+                </div>
+
+                <div class="info-item">
+                    <p>Time Window</p>
+                    <h3>10 Seconds</h3>
+                </div>
+
+                <div class="info-item">
+                    <p>Low Severity</p>
+                    <h3>20 Unique Ports</h3>
+                </div>
+
+                <div class="info-item">
+                    <p>Medium Severity</p>
+                    <h3>50 Unique Ports</h3>
+                </div>
+
+                <div class="info-item">
+                    <p>High Severity</p>
+                    <h3>100 Unique Ports</h3>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CAPTURE INFORMATION -->
+        <section class="system-panel">
+
+            <div class="section-header">
+                <div>
+                    <h2>Network Capture</h2>
+                    <p>Current packet analysis environment</p>
+                </div>
+            </div>
+
+            <div class="system-info-grid">
+
+                <div class="info-item">
+                    <p>Capture File</p>
+                    <h3>port_scan_investigation.pcapng</h3>
+                </div>
+
+                <div class="info-item">
+                    <p>Packet Analyzer</p>
+                    <h3>Scapy</h3>
+                </div>
+
+                <div class="info-item">
+                    <p>Capture Format</p>
+                    <h3>PCAPNG</h3>
+                </div>
+
+                <div class="info-item">
+                    <p>Report Storage</p>
+                    <h3>reports/</h3>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- TECHNOLOGY STACK -->
+        <section class="system-panel">
+
+            <div class="section-header">
+                <div>
+                    <h2>Technology Stack</h2>
+                    <p>Technologies used in this project</p>
+                </div>
+            </div>
+
+            <div class="system-info-grid">
+
+                <div class="info-item">
+                    <p>Backend</p>
+                    <h3>Python + Flask</h3>
+                </div>
+
+                <div class="info-item">
+                    <p>Packet Analysis</p>
+                    <h3>Scapy / Wireshark</h3>
+                </div>
+
+                <div class="info-item">
+                    <p>Frontend</p>
+                    <h3>HTML / CSS / JavaScript</h3>
+                </div>
+
+                <div class="info-item">
+                    <p>Visualization</p>
+                    <h3>Chart.js</h3>
+                </div>
+
+                <div class="info-item">
+                    <p>Report Formats</p>
+                    <h3>JSON / CSV</h3>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <footer class="dashboard-footer">
+            <p>NETGUARD Network Threat Detection Platform &copy; 2026</p>
+        </footer>
+
+    </main>
+
+</div>
+
+</body>
+</html>
