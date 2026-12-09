@@ -1,2 +1,2 @@
 source_ip,destination_ip,first_seen,last_seen,scan_duration,syn_packets,unique_ports,severity
-127.0.0.1,127.0.0.1,2026-11-30 21:51:20,2026-11-30 21:51:21,1.183,1001,1000,HIGH
+127.0.0.1,127.0.0.1,2026-12-09 13:34:49,2026-12-09 13:34:49,0.003,100,100,HIGH

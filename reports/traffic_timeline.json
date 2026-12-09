@@ -1,10 +1,586 @@
 [
     {
         "time": "+0s",
-        "syn_packets": 820
+        "syn_packets": 100
     },
     {
         "time": "+1s",
-        "syn_packets": 181
+        "syn_packets": 0
+    },
+    {
+        "time": "+2s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+3s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+4s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+5s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+6s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+7s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+8s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+9s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+10s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+11s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+12s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+13s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+14s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+15s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+16s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+17s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+18s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+19s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+20s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+21s",
+        "syn_packets": 101
+    },
+    {
+        "time": "+22s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+23s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+24s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+25s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+26s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+27s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+28s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+29s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+30s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+31s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+32s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+33s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+34s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+35s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+36s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+37s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+38s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+39s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+40s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+41s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+42s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+43s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+44s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+45s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+46s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+47s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+48s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+49s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+50s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+51s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+52s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+53s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+54s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+55s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+56s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+57s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+58s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+59s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+60s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+61s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+62s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+63s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+64s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+65s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+66s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+67s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+68s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+69s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+70s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+71s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+72s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+73s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+74s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+75s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+76s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+77s",
+        "syn_packets": 100
+    },
+    {
+        "time": "+78s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+79s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+80s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+81s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+82s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+83s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+84s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+85s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+86s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+87s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+88s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+89s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+90s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+91s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+92s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+93s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+94s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+95s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+96s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+97s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+98s",
+        "syn_packets": 100
+    },
+    {
+        "time": "+99s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+100s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+101s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+102s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+103s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+104s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+105s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+106s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+107s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+108s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+109s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+110s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+111s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+112s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+113s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+114s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+115s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+116s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+117s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+118s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+119s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+120s",
+        "syn_packets": 100
+    },
+    {
+        "time": "+121s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+122s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+123s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+124s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+125s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+126s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+127s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+128s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+129s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+130s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+131s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+132s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+133s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+134s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+135s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+136s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+137s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+138s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+139s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+140s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+141s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+142s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+143s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+144s",
+        "syn_packets": 0
+    },
+    {
+        "time": "+145s",
+        "syn_packets": 100
     }
 ]
